@@ -1,0 +1,13 @@
+---
+- name: Message of the Day
+  hosts: localhost
+  connection: local
+  become: true
+  gather_facts: false
+  vars:
+    motd_message: 'Hello friend!'
+  tasks:
+    - name: Change system greeting
+      ansible.builtin.copy:
+        dest: /etc/motd
+        content: "{{ motd_message }}"
