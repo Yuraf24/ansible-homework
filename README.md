@@ -8,19 +8,19 @@
 - Скачивание дистрибутива Apache Kafka.
 - Создание директории для установки.
 - Распаковка архива.
-![ansible-playbook](screenshots/Снимок экрана от 2026-12-29 22-02-57.png)
+![ansible-playbook](screenshots/kafka.png)
 
 ### 2. Tuned (`tuned.yml`)
 - Установка пакета `tuned`.
 - Запуск службы.
 - Настройка автоматического запуска службы при загрузке системы.
-![ansible-playbook](screenshots/Снимок экрана от 2026-12-29 22-03-37.png)
+![ansible-playbook](screenshots/tuned.png)
 
 ### 3. MOTD (`motd.yml`)
 - Настройка приветственного сообщения системы.
 - Использование переменной Ansible.
 - Запись сообщения в `/etc/motd`.
-![ansible-playbook](screenshots/Снимок экрана от 2026-12-29 22-04-18.png)
+![ansible-playbook](screenshots/motd.png)
 
 ## Структура проекта
 
